@@ -1,0 +1,196 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html{
+    font-size: 62.5%;
+}
+.parent{
+    display: flex;
+    flex-direction: column;
+}
+/* 1 heading */
+.heading {
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    background-color: rgb(42, 42, 110);
+    padding: 0.5rem;
+}
+
+/* Heading text */
+.heading h1 {
+    flex: 1;
+    font-size: clamp(1.4rem, 3vw, 2.5rem);
+    text-align: center;
+    
+    color: rgb(209, 197, 197);
+    word-spacing: 1rem;
+    padding: 0.5rem;
+    width: 100%;
+}
+
+/* Reset button */
+.reset-button {
+    position:absolute;
+    right: 0rem;
+    top: 0.9rem;
+    padding: 0.6rem 1.2rem;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 0.15rem;
+    border-radius: 1.5rem;
+    cursor: pointer;
+    border: none;
+    background-color: rgb(18, 18, 90);
+    color: white;
+    white-space: nowrap;
+    margin-right: 0.5rem;
+}
+
+/* Hover & active */
+.reset-button:hover {
+    background-color: rgb(79, 79, 95);
+}
+
+.reset-button:active {
+    background-color: rgb(20, 87, 20);
+}
+
+/* 2 battle screen */
+.battle-screen{
+    display: flex;
+    background-color: #141414;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    flex-wrap: wrap;
+}
+/* player-video  Div*/
+.player-div{
+    border: 0.3rem solid green;
+    border-radius: 3rem;
+}
+.player-video{
+    width: 100%;
+    height: 23rem;
+    border-radius: 3rem;
+}
+/* AI-video div */
+.common{
+    text-align: center;
+    font-size: 3rem;
+    font-family: 'Times New Roman', Times, serif;
+    color: azure;
+    font-weight: 600;
+    letter-spacing: 0.2rem;
+    text-shadow: 2px 2px 2px blue;
+    padding: 0.4rem;
+}
+.AI-div{
+    border: 0.3rem solid rgb(170, 9, 9);
+    border-radius: 3rem;
+}
+.AI-video{
+    width: 100%;
+    height: 23rem;
+    border-radius: 3rem;
+}
+#vs{
+    font-family: "Outfit", sans-serif;
+    color: white;
+    font-size: 3rem;
+    padding: 1rem;
+    text-shadow: 3px 3px 4px red;
+}
+
+/*  3socring score*/
+
+.scoreboard {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  background-color: #696969;
+  padding: 0.5rem;
+}
+
+.score {
+  background-color: rgb(68, 26, 110);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  min-width: 120px;
+  font-size: 2.5rem;
+  font-weight: 700;
+  transition: transform 0.3s ease;
+}
+.score:hover{
+    transform: scale(1.1);
+    box-shadow: 0.2rem 0.2rem 0.2rem  rgb(189, 160, 158);
+}
+
+
+
+.score.player { background-color: rgb(42, 134, 80); }
+.score.ai { background-color: rgb(98, 106, 18); }
+.score.draw { background-color: rgb(146, 7, 0); }
+
+
+
+/* 4-options */
+/* Container for all options */
+.option {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 7rem;        
+    padding: 1rem;
+    background-color: #141414;
+    flex-wrap: wrap;      /* allows wrapping on smaller screens */
+}
+
+/* Common style for each option button */
+.common-option {
+    height: 9rem;
+    width: 9rem;
+    border-radius: 50%;
+    cursor: pointer;
+    overflow: hidden;    /* ensures the image doesn't spill out */
+    transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+/* Image inside the option */
+.common-option img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+
+/* Hover effect */
+.common-option:hover {
+    transform: scale(1.1);
+    opacity: 0.9;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+}
+
+/* Active / clicked effect */
+.common-option:active {
+    transform: scale(0.95);
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.6);
+}
+
+/* result */
+
+.result-class {
+    background-color: #555555;
+    color: white;
+    font-size: 4rem;
+    font-weight: 700;
+    text-align: center;
+
+}
